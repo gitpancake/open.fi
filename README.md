@@ -1,5 +1,7 @@
 # open-fi
 
+> This app is no longer hosted. Clone it and run it yourself.
+
 AI-powered dashboard for your [Fi](https://tryfi.com) dog collar. Ask natural language questions about your dog — location, activity, sleep, device status — and get answers powered by Claude.
 
 ## Architecture
