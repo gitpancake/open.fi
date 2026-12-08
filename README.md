@@ -1,4 +1,4 @@
-# open-fi
+# open.fi
 
 > This app is no longer hosted. Clone it and run it yourself.
 
@@ -68,7 +68,7 @@ Only the web package needs env vars:
 ## Project Structure
 
 ```
-open-fi/
+open.fi/
 ├── pnpm-workspace.yaml
 ├── package.json
 ├── packages/
